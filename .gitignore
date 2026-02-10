@@ -1,0 +1,6 @@
+/.deepeval
+/.env
+/.env.local
+/.pytest_cache
+/VENV
+/__pycache__
